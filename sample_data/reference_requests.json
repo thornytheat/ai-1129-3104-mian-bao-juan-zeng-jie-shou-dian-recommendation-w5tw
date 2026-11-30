@@ -1,0 +1,76 @@
+[
+  {
+    "key": "primary",
+    "label": "当日余量转捐",
+    "judgments": {
+      "D-15": 3,
+      "D-11": 2,
+      "D-32": 1
+    },
+    "request": {
+      "text": "餐包 无坚果 社区",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "goods": [
+          "餐包"
+        ],
+        "allergens": [
+          "麸质"
+        ],
+        "ready": 860,
+        "expiry": 1200,
+        "boxes": 12,
+        "units": 8
+      }
+    }
+  },
+  {
+    "key": "secondary",
+    "label": "含芝麻小批单",
+    "judgments": {
+      "D-32": 3,
+      "D-41": 2
+    },
+    "request": {
+      "text": "餐包 芝麻",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "goods": [
+          "餐包"
+        ],
+        "allergens": [
+          "麸质",
+          "芝麻"
+        ],
+        "ready": 960,
+        "expiry": 1200,
+        "boxes": 5,
+        "units": 6
+      }
+    }
+  },
+  {
+    "key": "exception",
+    "label": "保质过短",
+    "judgments": {},
+    "request": {
+      "text": "餐包",
+      "as_of": "2026-11-29T11:00:00+08:00",
+      "top_k": 5,
+      "criteria": {
+        "goods": [
+          "餐包"
+        ],
+        "allergens": [
+          "麸质"
+        ],
+        "ready": 860,
+        "expiry": 890,
+        "boxes": 12,
+        "units": 8
+      }
+    }
+  }
+]

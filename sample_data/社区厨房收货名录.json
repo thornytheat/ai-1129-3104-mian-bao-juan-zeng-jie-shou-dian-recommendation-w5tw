@@ -1,0 +1,349 @@
+[
+  {
+    "id": "D-11",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "松栎社区厨房",
+    "index_text": "社区 餐包 无坚果",
+    "group": "社区厨房",
+    "facts": {
+      "food": [
+        "餐包",
+        "面包"
+      ],
+      "declines": [
+        "芝麻"
+      ],
+      "opens": 900,
+      "closes": 1120,
+      "travel": 21,
+      "max_units": 86,
+      "hold": 120,
+      "distance": 5.4
+    }
+  },
+  {
+    "id": "D-15",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "南会堂集体供餐点",
+    "index_text": "社区 餐包 份装",
+    "group": "供餐配送",
+    "facts": {
+      "food": [
+        "餐包"
+      ],
+      "declines": [
+        "芝麻",
+        "花生"
+      ],
+      "opens": 870,
+      "closes": 1020,
+      "travel": 17,
+      "max_units": 140,
+      "hold": 140,
+      "distance": 3.1
+    }
+  },
+  {
+    "id": "D-24",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "工友早餐柜",
+    "index_text": "餐包 早食",
+    "group": "社区厨房",
+    "facts": {
+      "food": [
+        "餐包"
+      ],
+      "declines": [],
+      "opens": 555,
+      "closes": 850,
+      "travel": 8,
+      "max_units": 120,
+      "hold": 90,
+      "distance": 2.5
+    }
+  },
+  {
+    "id": "D-32",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "东馆职工食堂",
+    "index_text": "餐包 芝麻 无坚果",
+    "group": "集体供餐",
+    "facts": {
+      "food": [
+        "餐包",
+        "吐司"
+      ],
+      "declines": [
+        "花生"
+      ],
+      "opens": 850,
+      "closes": 1230,
+      "travel": 35,
+      "max_units": 74,
+      "hold": 100,
+      "distance": 9.6
+    }
+  },
+  {
+    "id": "D-41",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "环路救助站",
+    "index_text": "面包 餐包 芝麻",
+    "group": "救助机构",
+    "facts": {
+      "food": [
+        "餐包"
+      ],
+      "declines": [],
+      "opens": 900,
+      "closes": 1250,
+      "travel": 40,
+      "max_units": 38,
+      "hold": 70,
+      "distance": 8.8
+    }
+  },
+  {
+    "id": "D-45",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "儿童课后点",
+    "index_text": "面包 奶香",
+    "group": "学校厨房",
+    "facts": {
+      "food": [
+        "面包"
+      ],
+      "declines": [
+        "芝麻",
+        "麸质"
+      ],
+      "opens": 970,
+      "closes": 1090,
+      "travel": 9,
+      "max_units": 90,
+      "hold": 85,
+      "distance": 3.0
+    }
+  },
+  {
+    "id": "D-57",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "晴台收货柜",
+    "index_text": "餐包 社区",
+    "group": "救助机构",
+    "facts": {
+      "food": [
+        "餐包"
+      ],
+      "declines": [],
+      "opens": 840,
+      "closes": 1200,
+      "travel": 24,
+      "max_units": 6,
+      "hold": 120,
+      "distance": 4.2
+    }
+  },
+  {
+    "id": "D-63",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "远岑集餐点",
+    "index_text": "餐包 大宗",
+    "group": "供餐配送",
+    "facts": {
+      "food": [
+        "餐包"
+      ],
+      "declines": [],
+      "opens": 840,
+      "closes": 1100,
+      "travel": 89,
+      "max_units": 200,
+      "hold": 260,
+      "distance": 22.0
+    }
+  },
+  {
+    "id": "D-11",
+    "revision": 2,
+    "published_at": "2026-11-29T13:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "松栎社区厨房 · 午后修订",
+    "index_text": "社区 餐包 无坚果",
+    "group": "社区厨房",
+    "facts": {
+      "food": [
+        "餐包",
+        "面包"
+      ],
+      "declines": [
+        "芝麻"
+      ],
+      "opens": 900,
+      "closes": 1120,
+      "travel": 21,
+      "max_units": 86,
+      "hold": 120,
+      "distance": 5.4
+    },
+    "future_fixture": true
+  },
+  {
+    "id": "D-11-REVIEW",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "松栎社区厨房",
+    "index_text": "社区 餐包 无坚果",
+    "group": "社区厨房",
+    "facts": {
+      "food": null,
+      "declines": [
+        "芝麻"
+      ],
+      "opens": 900,
+      "closes": 1120,
+      "travel": 21,
+      "max_units": 86,
+      "hold": 120,
+      "distance": 5.4
+    }
+  },
+  {
+    "id": "D-11-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "松栎社区厨房",
+    "index_text": "社区 餐包 无坚果",
+    "group": "社区厨房",
+    "facts": {
+      "food": [
+        "餐包",
+        "面包"
+      ],
+      "declines": [
+        "芝麻"
+      ],
+      "opens": 900,
+      "closes": 1120,
+      "travel": 21,
+      "max_units": 86,
+      "hold": 120,
+      "distance": 5.4
+    }
+  },
+  {
+    "id": "D-11-CONFLICT",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "松栎社区厨房 · 冲突回执",
+    "index_text": "社区 餐包 无坚果",
+    "group": "社区厨房",
+    "facts": {
+      "food": [
+        "餐包",
+        "面包"
+      ],
+      "declines": [
+        "芝麻"
+      ],
+      "opens": 900,
+      "closes": 1120,
+      "travel": 21,
+      "max_units": 86,
+      "hold": 120,
+      "distance": 5.4
+    }
+  },
+  {
+    "id": "D-11",
+    "revision": 1,
+    "published_at": "2026-11-20T08:00:00+08:00",
+    "effective_from": "2026-11-20T08:00:00+08:00",
+    "effective_to": null,
+    "status": "live",
+    "title": "松栎社区厨房",
+    "index_text": "社区 餐包 无坚果",
+    "group": "社区厨房",
+    "facts": {
+      "food": [
+        "餐包",
+        "面包"
+      ],
+      "declines": [
+        "芝麻"
+      ],
+      "opens": 900,
+      "closes": 1120,
+      "travel": 21,
+      "max_units": 86,
+      "hold": 120,
+      "distance": 5.4
+    }
+  },
+  {
+    "id": "D-63",
+    "revision": 1,
+    "published_at": "2026-10-21T09:00:00+08:00",
+    "effective_from": "2026-10-21T09:00:00+08:00",
+    "effective_to": "2026-11-20T08:00:00+08:00",
+    "status": "live",
+    "title": "远岑集餐点 · 初次登记",
+    "index_text": "餐包 大宗",
+    "group": "供餐配送",
+    "facts": {
+      "food": [
+        "餐包"
+      ],
+      "declines": [],
+      "opens": 840,
+      "closes": 1100,
+      "travel": 89,
+      "max_units": 200,
+      "hold": 260,
+      "distance": 22.0
+    }
+  }
+]
