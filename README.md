@@ -35,3 +35,6 @@ docker compose exec -T app python -m bakeryrelay.cli evaluate --cutoff 5
 | `handover_clearance` | `/api/v1/handover_clearance` |
 | `box_yield` | `/api/v1/box_yield` |
 | `donation_account` | `/api/v1/donation_account` |
+| `session_pager` | `/api/v1/search/pages` · `/api/v1/search/pages/next` |
+
+翻页检索：`POST /api/v1/search/pages` 发出首页并返回 `next_cursor`，凭它调 `/api/v1/search/pages/next` 续页，直到 `done` 取完本次候选名单。续页按当前名录重算：失效站点从待发剔除（见 `pruned`），新放行站点补入（见 `joined`），已发出站点不重复。本地可用 `python -m bakeryrelay.cli pages primary --page-size 2` 查看完整翻页过程。

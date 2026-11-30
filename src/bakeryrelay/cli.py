@@ -4,6 +4,7 @@ import json
 import sys
 
 from .flow import run_search,replay,sample_case
+from .session_pager.service import open_session,turn_page
 from .settings import TITLE,case_records,read_json,source_records
 from .surplus_descriptor.contracts import RequestError
 
@@ -16,6 +17,12 @@ def setup():
     batch.add_argument('--cutoff',default=5,type=int)
     batch.add_argument('--ledger')
     batch.set_defaults(action=benchmark)
+    paging=modes.add_parser('pages',help='翻页取完本次候选名单')
+    paging.add_argument('case',nargs='?',default='primary')
+    paging.add_argument('--page-size',type=int,help='每页站点数，默认沿用单据 top_k')
+    paging.add_argument('--max-pages',type=int,default=30)
+    paging.add_argument('--ledger')
+    paging.set_defaults(action=paged)
     for name,action in [('search',preset),('inspect',external)]:
         search=modes.add_parser(name)
         if action is preset:
@@ -39,6 +46,20 @@ def benchmark(options):
 def preset(options):
     registered=sample_case(options.case)
     return get_receipt(registered['request'],options)
+
+
+def paged(options):
+    document=dict(sample_case(options.case)['request'])
+    if options.page_size is not None:
+        document['top_k']=options.page_size
+    events=source_records(options.ledger)
+    turned=[]
+    receipt=open_session(document,events)
+    turned.append(receipt)
+    while receipt['next_cursor'] is not None and len(turned)<options.max_pages:
+        receipt=turn_page(receipt['next_cursor'],events)
+        turned.append(receipt)
+    return {'case':options.case,'pages_turned':len(turned),'done':turned[-1]['done'],'pages':turned}
 
 
 def external(options):

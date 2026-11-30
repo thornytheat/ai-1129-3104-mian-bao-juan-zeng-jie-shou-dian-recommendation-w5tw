@@ -5,6 +5,7 @@ from fastapi import APIRouter,Body,FastAPI,HTTPException,Query
 from fastapi.responses import JSONResponse
 
 from .flow import replay,run_search,sample_case
+from .session_pager.service import open_session,turn_page
 from .settings import TITLE, ROLE, FORM, SCENARIO, case_records, source_records
 from .surplus_descriptor.contracts import RequestError
 from .surplus_descriptor.service import FIELD_RULES,describe_request,parse
@@ -59,6 +60,19 @@ def handler(stage,operation_name):
 
 for operation,step in (('surplus_descriptor', 'request'), ('receiver_register', 'snapshot'), ('catchment_recall', 'recall'), ('handover_clearance', 'eligibility'), ('box_yield', 'ranking'), ('donation_account', 'audit'), ('search', 'audit')):
     router.add_api_route('/'+operation,handler(Stage(step),operation),methods=['POST'],summary=f'{FORM} · {operation}')
+
+
+@router.post('/search/pages',summary=f'{FORM} · 翻页检索')
+def open_search_page(document:Payload):
+    return open_session(document,source_records())
+
+
+@router.post('/search/pages/next',summary=f'{FORM} · 续页')
+def continue_search_page(document:Payload):
+    cursor=document.get('cursor')
+    if not isinstance(cursor,str):
+        raise RequestError({'cursor':'需要上一页返回的 next_cursor'})
+    return turn_page(cursor,source_records())
 
 
 @router.get('/cases/{key}/result')

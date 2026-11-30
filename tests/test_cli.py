@@ -24,6 +24,17 @@ def test_cli_evaluate(capsys):
     assert result['judged']==2
 
 
+def test_cli_pages_walks_roster(capsys):
+    assert main(['pages','primary','--page-size','1'])==0
+    result=json.loads(capsys.readouterr().out)
+    assert result['done'] and result['pages_turned']==4
+    ids=[row['id'] for page in result['pages'] for row in page['results']]
+    assert ids==['D-15','D-11','D-32','D-41']
+    assert main(['pages','exception','--page-size','2'])==0
+    empty=json.loads(capsys.readouterr().out)
+    assert empty['done'] and empty['pages'][0]['results']==[]
+
+
 def test_cli_custom_request_does_not_mutate_samples(capsys,tmp_path):
     import bakeryrelay.settings as settings
     payload=settings.case_records()[0]['request']; payload['top_k']=1
